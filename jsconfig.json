@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "checkJs": true, // enable type-checking for JS
+        "allowJs": true, // allow JS files
+        "noEmit": true, // don’t output any JS
+        "target": "ESNext",
+        "module": "ESNext"
+    }
+}
