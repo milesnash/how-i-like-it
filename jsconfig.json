@@ -4,6 +4,7 @@
         "allowJs": true, // allow JS files
         "noEmit": true, // don’t output any JS
         "target": "ESNext",
-        "module": "ESNext"
+        "module": "ESNext",
+        "moduleResolution": "nodenext"
     }
 }
